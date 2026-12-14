@@ -281,12 +281,13 @@ m84039_231005_222902_s1/15075468/ccs	0	chr19	1184505	60	5S202=1X99=1I158=1X216=1
 
 
 :question:
-	Compare the two records above. 
+Compare the two records above. 
 
-	* Which fields change after alignment? What does the FLAG of the unaligned read mean? 
-	* Scroll to the end of the unaligned read. Roughly how long is this read compared to the short reads in sample_C.bam? 
-	* Look at the quality string and the `rq` tag (the predicted accuracy of the read). Is this read more or less accurate than you might have expected from a long read? 
-	* Why might a sequencing platform deliver reads as uBAM rather than FASTQ? (Hint: think about the tags.)
+* Which fields change after alignment? What does the FLAG of the unaligned read mean? 
+* Scroll to the end of the unaligned read. Roughly how long is this read compared to the short reads in sample_C.bam? 
+* Look at the quality string and the `rq` tag (the predicted accuracy of the read). Is this read more or less accurate than you might have expected from a long read? 
+* Why might a sequencing platform deliver reads as uBAM rather than FASTQ? (Hint: think about the tags.)
+
 
 Next, download the HG002 files to your computer:
 
